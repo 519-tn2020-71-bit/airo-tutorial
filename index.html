@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>강원아이로 따라 하기</title>
+<link rel="stylesheet" href="tut.css">
+<style>
+.hd{background:#14213d;color:#fff}
+.hd .in{max-width:1040px;margin:0 auto;padding:44px 28px 40px}
+.hd .kick{margin:0;font-size:13px;font-weight:700;color:#e0a93b}
+.hd h1{margin:8px 0 10px;font-size:36px;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.hd p{margin:0;color:#c5ccda;font-size:16px}
+.ix{max-width:1040px;margin:0 auto;padding:12px 28px 120px}
+.ix h2{font-size:13px;font-weight:700;color:var(--ink);margin:44px 0 0;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.ix h3{font-size:22px;margin:22px 0 8px}
+.ix p{margin:.4em 0}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 6px}
+.feat div{padding:14px 16px 16px;font-size:14px;color:var(--sub)}
+.feat div+div{border-left:1px solid var(--line)}
+.feat b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}
+.note{font-size:12.5px;color:var(--sub)}
+.map{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 0}
+.map th,.map td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+.map th{white-space:nowrap;width:11em;font-weight:700}
+.map a{color:var(--type)}
+.chk{margin:10px 0 0;padding-left:1.2em;font-size:15px}
+.chk li{margin:.35em 0}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-bottom:1px solid var(--line)}
+.list a,.list .off{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:baseline;padding:15px 8px;color:inherit;text-decoration:none}
+.list a:hover{background:#f5f6f9}
+.list .no{font-weight:700;color:var(--click);font-variant-numeric:tabular-nums}
+.list .t{font-size:17px;font-weight:700}
+.list small{display:block;font-size:14px;font-weight:400;color:var(--sub);margin-top:2px}
+.list .go{font-size:13px;color:var(--sub)}
+.list .off{color:#646b7a}
+.list .off .no{color:#646b7a}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:14px;font-size:15px}
+.how b{display:block;margin-bottom:2px}
+@media (max-width:760px){
+  .hd .in{padding:30px 18px 28px}.hd h1{font-size:28px}
+  .ix{padding:4px 18px 90px}
+  .feat{grid-template-columns:1fr 1fr}.feat div:nth-child(3){border-left:0}.feat div:nth-child(n+3){border-top:1px solid var(--line)}
+  .map th{width:auto;white-space:normal}
+  .list a,.list .off{grid-template-columns:48px 1fr}.list .go{display:none}
+  .how{grid-template-columns:1fr;gap:12px}
+}
+</style>
+</head>
+<body>
+<header class="hd"><div class="in">
+  <p class="kick">강원아이로 실습 연수</p>
+  <h1>강원아이로 따라 하기</h1>
+  <p>화면마다 누를 곳에 번호를 붙였어요. 연수 때는 <b style="color:#fff">연수장 화면</b>, 집에서는 <b style="color:#fff">혼자 해 보기</b>로 보세요.</p>
+</div></header>
+
+<main class="ix">
+  <h2>강원아이로란?</h2>
+  <h3>강원아이로(AIRO)</h3>
+  <p>강원도교육청의 <b>AI 교수학습 플랫폼</b>이에요. 수업 준비, 수업, 평가, 학생 성장 기록까지 한곳에서 해요. 주소는 <span class="kbd">airo.gwedu.kr</span></p>
+  <div class="feat">
+    <div><b>편리한 학급 운영</b>학생 학습 현황, 수업, 운영 등의 학급 관리</div>
+    <div><b>다양한 수업지원 도구</b>통합학습창의 학습도구·소통도구·자료 연동</div>
+    <div><b>자기주도 학습</b>학습 콘텐츠로 학생 스스로 공부</div>
+    <div><b>AI 맞춤형 진단</b>AI 분석으로 학생별 진단과 콘텐츠 추천</div>
+  </div>
+  <p class="note">교사용 매뉴얼 7쪽의 주요 기능 네 가지</p>
+
+  <table class="map">
+    <tr><th>나의 교실</th><td>과목을 열고 수업을 만들어, <b>통합학습창</b>(Smart Classroom)에서 수업해요. <a href="class1.html">3장</a></td></tr>
+    <tr><th>AI로 평가</th><td>단원별 학습 진단을 AI 문항으로 만들고 결과를 봐요.</td></tr>
+    <tr><th>학습 콘텐츠</th><td>EBS 영상·교재·문항을 찾아요. AI가 수준에 맞춰 추천도 해요.</td></tr>
+    <tr><th>리포트</th><td>출석·과제·문제풀이 참여율과 학생의 자기주도 학습 통계</td></tr>
+    <tr><th>Smart Classboard</th><td>지난 수업 기록(교재·필기·문제풀이 결과)과 게시판 같은 보드</td></tr>
+    <tr><th>오른쪽 아래 AI 메뉴</th><td><b>AI 서술형 평가</b>(<a href="seosul.html">4장</a>) · AI 수능형 평가 · <b>AI 진학 컨설팅</b>(<a href="jinhak.html">5장</a>, 고등학교) · AI 교재 저작도구 · 타자연습 · AI 교원지원비서</td></tr>
+  </table>
+
+  <h2>쓰기 전에 확인할 것 (매뉴얼 8쪽)</h2>
+  <ul class="chk">
+    <li><b>크롬</b>으로 여세요. 다른 브라우저에서는 일부 기능이 안 될 수 있어요(아이패드 사파리에서 수업 입장이 안 된 적이 있어요).</li>
+    <li>학생 비밀번호는 잊지 않게 <b>쉽게</b> 정하도록 일러 주세요.</li>
+    <li>무선이면 공유기 가까이에서, 되도록 <b>Wi-Fi 5G</b>로 잡으세요.</li>
+    <li>수업 중에는 <b>통합학습창을 화면 맨 앞</b>에 두세요. 다른 탭이나 프로그램에 오래 머물면 연결이 끊길 수 있어요.</li>
+  </ul>
+
+  <h2>시작</h2>
+  <ul class="list">
+    <li><a href="login.html"><span class="no">1</span><span class="t">강원아이로 로그인<small>선생님 계정 · 처음 로그인할 때 본인 인증</small></span><span class="go">7단계 →</span></a></li>
+    <li><a href="main.html"><span class="no">2</span><span class="t">메인 화면 둘러보기<small>로그인하면 처음 보이는 화면</small></span><span class="go">4단계 →</span></a></li>
+  </ul>
+
+  <h2>통합학습창(Smart Classroom)</h2>
+  <ul class="list">
+    <li><a href="class1.html"><span class="no">3-1</span><span class="t">과목 열고 수업 만들기<small>통합학습창에 들어가기 전 준비</small></span><span class="go">7단계 →</span></a></li>
+    <li><a href="class2.html"><span class="no">3-2</span><span class="t">수업에 들어가 자료 넣고 진행하기<small>교재 · 영상 · 문제풀이 · 모둠</small></span><span class="go">12단계 →</span></a></li>
+    <li><a href="class2b.html"><span class="no">3-2+</span><span class="t">여러 자료 넣기<small>교재 편집 · 유튜브 · 웹 URL · 화이트보드 · 문제집 · 모둠 구성</small></span><span class="go">16단계 →</span></a></li>
+    <li><a href="class3.html"><span class="no">3-3</span><span class="t">수업 중에 쓰는 도구<small>[수업 시작]을 누른 뒤 위쪽 막대 · 위젯</small></span><span class="go">5단계 →</span></a></li>
+  </ul>
+
+  <h2>AI 평가·진학</h2>
+  <ul class="list">
+    <li><a href="seosul.html"><span class="no">4</span><span class="t">AI 서술형 평가<small>문제 만들기 → 컴퓨터·종이 과제 내기 → 답안 확인 → AI 채점·피드백</small></span><span class="go">18단계 →</span></a></li>
+    <li><a href="jinhak.html"><span class="no">5</span><span class="t">AI 진학 컨설팅(바이브온T)<small>나이스에서 학생부 받기 → 일괄 등록 → AI 분석 리포트</small></span><span class="go">17단계 →</span></a></li>
+  </ul>
+
+  <h2>보는 법</h2>
+  <div class="how">
+    <div><b>혼자 해 보기</b>위에서 아래로 읽어요. 그림을 누르면 크게 보고 끌어 볼 수 있어요. 한 단계를 마치면 체크해 두세요.</div>
+    <div><b>연수장 화면</b>→ ← 로 넘기고, Z 로 누를 곳을 확대해요. 누를 곳을 하나씩 짚어 줘요.</div>
+  </div>
+</main>
+</body>
+</html>
