@@ -139,7 +139,7 @@ button{font:inherit;cursor:pointer}
 .tip .lbl{margin-right:6px}
 @media (max-width:760px){.top h1{visibility:hidden;font-size:0}.top .in{gap:8px;padding:8px 12px}.modes button{padding:6px 10px;font-size:13px}.top .home{padding:5px 8px;font-size:13px}}
 
-/* ===== 디자인: 기관 매뉴얼형 (2026-12-10 선생님이 시안 셋 중 고름) ===== */
+/* ===== 디자인: 기관 매뉴얼형 (2026-12-10 선생님이 시안 셋 중 고름, 시안 원본 */
 :root{--ink:#14213d;--sub:#566079;--line:#d9dde5;--bg:#fff;--card:#fff;--click:#c2410c;--type:#1d4ed8;--hint:#5b6475;--ok:#1f7a4d}
 body{background:#fff;font-size:16px}
 

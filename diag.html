@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7. AI로 평가(단원 진단)</title>
+<link rel="stylesheet" href="tut.css">
+</head>
+<body>
+<script>
+window.TUT = {
+  id: 'diag',
+  title: "7. AI로 평가(단원 진단)",
+  sub: "단원을 골라 진단 문항 내기 → 결과 보기",
+  lead: `
+    <p>단원마다 AI가 문항을 골라 진단 평가를 만들어 주고, 학생 수준을 다섯 단계로 보여 줘요. 과목이 먼저 열려 있어야 해요(<a href="class1.html">3-1</a>).</p><p>그림은 「2026 강원아이로 교원 활용 매뉴얼」의 화면이에요. 파란 테두리와 파란 번호는 매뉴얼에 원래 있던 것이고, 주황 네모와 번호가 이 튜토리얼의 표시예요.</p>`,
+  steps: [
+    {
+      img: 'img/board/open.jpg', size: [2082, 753],
+      title: "위쪽 메뉴에서 [AI로 평가]",
+      src: '2026 교원 활용 매뉴얼 30쪽',
+      acts: [
+        { kind: 'click', box: [33, 16, 9.5, 10], text: "위쪽 메뉴의 <b>[AI로 평가]</b>를 누릅니다." }
+      ]
+    },
+    {
+      img: 'img/diag/main.jpg', size: [1825, 1949],
+      title: "과목과 단원 고르기",
+      src: '2026 교원 활용 매뉴얼 31쪽',
+      acts: [
+        { kind: 'click', box: [1.5, 9.5, 97, 5], text: "<b>과목</b>을 고릅니다." },
+        { kind: 'hint', box: [1.5, 15.5, 97, 19.5], text: "<b>진행 중</b>인 평가와 <b>최근 완료</b>한 평가, 응시한 학생 수" },
+        { kind: 'click', box: [91, 38, 4.5, 3.5], text: "단원 오른쪽 <b>[▼]</b>를 누르면 그 단원의 평가가 펼쳐져요." },
+        { kind: 'hint', box: [77, 81.5, 17.5, 4.5], text: "이미 낸 단원이면 <b>[재평가]</b>와 <b>[결과보기]</b>가 나와요." }
+      ]
+    },
+    {
+      img: 'img/diag/go.jpg', size: [1825, 983],
+      title: "[평가하기]",
+      src: '2026 교원 활용 매뉴얼 32쪽',
+      acts: [
+        { kind: 'click', box: [81.5, 88, 9, 8], text: "펼친 단원에서 <b>[평가하기]</b>를 누릅니다." }
+      ]
+    },
+    {
+      img: 'img/diag/form.jpg', size: [1825, 1160],
+      title: "대상·범위·응시 시간 확인",
+      src: '2026 교원 활용 매뉴얼 32쪽',
+      acts: [
+        { kind: 'hint', box: [15, 29, 70, 32.5], text: "<b>평가 대상</b>과 <b>평가 범위</b>가 맞는지 봅니다." },
+        { kind: 'type', box: [29.5, 65.3, 55, 6.5], text: "<b>응시 시간</b>을 정합니다." },
+        { kind: 'click', box: [73, 80.5, 11.5, 7.5], text: "<b>[다음]</b>을 누릅니다." }
+      ]
+    },
+    {
+      img: 'img/diag/bank.jpg', size: [1825, 1094],
+      title: "문항 보고 [평가 생성하기]",
+      src: '2026 교원 활용 매뉴얼 33쪽',
+      acts: [
+        { kind: 'hint', box: [4, 25.5, 92.5, 58], text: "문항이 저절로 골라져 나와요." },
+        { kind: 'click', box: [71.3, 86.5, 11.5, 7.5], text: "<b>[미리보기]</b>로 문항을 확인합니다." },
+        { kind: 'click', box: [83.3, 86.5, 13, 7.5], text: "<b>[평가 생성하기]</b>를 누르면 학생에게 평가가 등록돼요." }
+      ]
+    },
+    {
+      img: 'img/diag/res.jpg', size: [1825, 1723],
+      title: "결과 보기",
+      src: '2026 교원 활용 매뉴얼 34쪽',
+      acts: [
+        { kind: 'click', box: [21.5, 22.3, 10, 4], text: "단원의 [결과보기]를 누르면 <b>[종합 결과]</b>가 열려요. 옆의 <b>[학생별 결과]</b>로 바꿔 볼 수도 있어요." },
+        { kind: 'hint', box: [4.5, 38.5, 45, 24], text: "전체 수준과 <b>응시·미응시 인원</b>" },
+        { kind: 'hint', box: [51, 38.5, 45, 24], text: "<b>매우 우수·우수·보통·다소 미흡·미흡</b>에 든 학생 수" },
+        { kind: 'hint', box: [4.5, 69, 45, 27], text: "<b>개념·응용·심화</b> 유형별 정답률" },
+        { kind: 'click', box: [85.3, 64.2, 10.5, 3.6], text: "<b>[문제 및 해설보기]</b>로 문항을 다시 봅니다." }
+      ],
+      tips: ["여러 단원의 결과는 <b>리포트 → 학습 리포트</b>에 모여요(<a href=\"class4.html\">3-4</a>의 13단계)."]
+    }
+  ],
+  next: `<b>다음: <a href="helpy.html">8장 AI 교원지원비서</a></b>`
+};
+</script>
+<script src="tut.js"></script>
+</body>
+</html>
